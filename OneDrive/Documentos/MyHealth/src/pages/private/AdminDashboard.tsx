@@ -15,13 +15,23 @@ export default function AdminDashboard() {
             <span className="admin-brand">MYHEALTH</span>
             <span className="admin-breadcrumb"> / CONTROL CENTRAL</span>
           </div>
-          <button onClick={logout}>Cerrar sesión ↗</button>
+
+          <button onClick={logout}>
+            Cerrar sesión ↗
+          </button>
         </header>
 
         <section className="admin-heading">
           <div>
-            <span className="admin-kicker">ADMINISTRACIÓN / 2026</span>
-            <h1>Centro de<br /><span>control.</span></h1>
+            <span className="admin-kicker">
+              ADMINISTRACIÓN / 2026
+            </span>
+
+            <h1>
+              Centro de<br />
+              <span>control.</span>
+            </h1>
+
             <p>
               Bienvenido, {profile?.name || "Administrador"}.
               Desde aquí puedes supervisar y gestionar las operaciones
@@ -31,6 +41,7 @@ export default function AdminDashboard() {
 
           <div className="admin-heading-side">
             <span className="admin-side-number">MH / 01</span>
+
             <div className="admin-side-block">
               <span>PLATAFORMA</span>
               <strong>MYHEALTH</strong>
@@ -47,28 +58,36 @@ export default function AdminDashboard() {
 
           <div className="admin-modules">
 
-            <article className="admin-module admin-module-users">
+            {/* USUARIOS */}
+            <Link
+              to="/admin/usuarios"
+              className="admin-module admin-module-users"
+            >
               <div className="admin-module-top">
                 <span>01 — CUENTAS</span>
-                <span>01</span>
+                <span>↗</span>
               </div>
+
               <div>
                 <h3>Usuarios</h3>
                 <p>
-                  Consulta y administra las cuentas registradas
+                  Consulta los pacientes registrados
                   en la plataforma.
                 </p>
               </div>
-              <span className="admin-module-status">
-                PRÓXIMAMENTE
-              </span>
-            </article>
 
+              <span className="admin-module-action">
+                ABRIR MÓDULO →
+              </span>
+            </Link>
+
+            {/* PROFESIONALES */}
             <article className="admin-module admin-module-professionals">
               <div className="admin-module-top">
                 <span>02 — EQUIPO</span>
                 <span>02</span>
               </div>
+
               <div>
                 <h3>Profesionales</h3>
                 <p>
@@ -76,11 +95,13 @@ export default function AdminDashboard() {
                   cuentas de acceso.
                 </p>
               </div>
+
               <span className="admin-module-status">
                 PRÓXIMAMENTE
               </span>
             </article>
 
+            {/* CITAS */}
             <Link
               to="/admin/citas"
               className="admin-module admin-module-appointments"
@@ -89,6 +110,7 @@ export default function AdminDashboard() {
                 <span>03 — AGENDA</span>
                 <span>↗</span>
               </div>
+
               <div>
                 <h3>Gestión de citas</h3>
                 <p>
@@ -96,16 +118,19 @@ export default function AdminDashboard() {
                   citas de todos los usuarios.
                 </p>
               </div>
+
               <span className="admin-module-action">
                 ABRIR MÓDULO →
               </span>
             </Link>
 
+            {/* CONTENIDO */}
             <article className="admin-module admin-module-content">
               <div className="admin-module-top">
                 <span>04 — SITIO WEB</span>
                 <span>04</span>
               </div>
+
               <div>
                 <h3>Contenido</h3>
                 <p>
@@ -113,6 +138,7 @@ export default function AdminDashboard() {
                   pública de MyHealth.
                 </p>
               </div>
+
               <span className="admin-module-status">
                 PRÓXIMAMENTE
               </span>

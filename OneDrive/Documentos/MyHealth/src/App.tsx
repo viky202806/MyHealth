@@ -19,12 +19,12 @@ import DashboardRedirect from "./pages/private/DashboardRedirect";
 import PatientDashboard from "./pages/private/PatientDashboard";
 import ProfessionalDashboard from "./pages/private/ProfessionalDashboard";
 import AdminDashboard from "./pages/private/AdminDashboard";
+import AdminUsers from "./pages/private/AdminUsers";
 
 import BookAppointment from "./pages/appointments/BookAppointment";
 import PatientAppointments from "./pages/appointments/PatientAppointments";
 import ProfessionalAppointments from "./pages/appointments/ProfessionalAppointments";
 import AdminAppointments from "./pages/appointments/AdminAppointments";
-
 import PatientRecord from "./pages/appointments/PatientRecord";
 
 function PublicLayout({ children }: { children: ReactNode }) {
@@ -96,8 +96,8 @@ export default function App() {
             path="/mis-citas"
             element={<PublicLayout><PatientAppointments /></PublicLayout>}
           />
-        
-        <Route
+
+          <Route
             path="/expediente"
             element={<PublicLayout><PatientRecord /></PublicLayout>}
           />
@@ -121,6 +121,11 @@ export default function App() {
           <Route
             path="/admin"
             element={<PublicLayout><AdminDashboard /></PublicLayout>}
+          />
+
+          <Route
+            path="/admin/usuarios"
+            element={<PublicLayout><AdminUsers /></PublicLayout>}
           />
 
           <Route
