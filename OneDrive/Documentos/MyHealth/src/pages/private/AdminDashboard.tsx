@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import "../../styles/dashboard.css";
@@ -82,24 +81,26 @@ export default function AdminDashboard() {
             </Link>
 
             {/* PROFESIONALES */}
-            <article className="admin-module admin-module-professionals">
+            <Link
+              to="/admin/profesionales"
+              className="admin-module admin-module-professionals"
+            >
               <div className="admin-module-top">
                 <span>02 — EQUIPO</span>
-                <span>02</span>
+                <span>↗</span>
               </div>
 
               <div>
                 <h3>Profesionales</h3>
                 <p>
-                  Registra especialistas y administra sus
-                  cuentas de acceso.
+                  Consulta los especialistas y sus cuentas registradas.
                 </p>
               </div>
 
-              <span className="admin-module-status">
-                PRÓXIMAMENTE
+              <span className="admin-module-action">
+                ABRIR MÓDULO →
               </span>
-            </article>
+            </Link>
 
             {/* CITAS */}
             <Link

@@ -1,4 +1,3 @@
-
 import type { ReactNode } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
@@ -20,6 +19,7 @@ import PatientDashboard from "./pages/private/PatientDashboard";
 import ProfessionalDashboard from "./pages/private/ProfessionalDashboard";
 import AdminDashboard from "./pages/private/AdminDashboard";
 import AdminUsers from "./pages/private/AdminUsers";
+import AdminProfessionals from "./pages/private/AdminProfessionals";
 
 import BookAppointment from "./pages/appointments/BookAppointment";
 import PatientAppointments from "./pages/appointments/PatientAppointments";
@@ -126,6 +126,11 @@ export default function App() {
           <Route
             path="/admin/usuarios"
             element={<PublicLayout><AdminUsers /></PublicLayout>}
+          />
+
+          <Route
+            path="/admin/profesionales"
+            element={<PublicLayout><AdminProfessionals /></PublicLayout>}
           />
 
           <Route
